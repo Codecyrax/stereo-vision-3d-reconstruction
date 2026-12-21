@@ -7,6 +7,10 @@ A C++ and OpenCV pipeline for single-camera intrinsic calibration, stereo extrin
 ```text
 stereo-vision-3d-reconstruction/
 ├── README.md
+├── data/
+│   ├── CALIB_data/                  # Stereo chessboard calibration & target image pairs
+│   └── STEREO_data/
+│ 
 ├── src/
    ├── camera_calibration.cpp       # Task 1: Intrinsic calibration for left & right cameras
    ├── stereo_calibration.cpp       # Task 2: Extrinsic stereo calibration (R, T)
@@ -14,12 +18,6 @@ stereo-vision-3d-reconstruction/
    └── point_cloud.py               # Point cloud processing/visualization script
 
 ```
-
-> Run this on your terminal inside the repo to download the CALIB and STEREO data needed for the project.
- #!/bin/bash
-curl -L -o ~/Downloads/stereo-vision-3d-reconstruction-dataset.zip\
-  https://www.kaggle.com/api/v1/datasets/download/codecyrax/stereo-vision-3d-reconstruction-dataset
-  
 > **Note on Generated Files:** Calibration matrices (`.yaml`), disparity maps (`.png`), and 3D point clouds (`.ply`) are not stored as static inputs—they are generated dynamically in the working directory as you run each step of the pipeline below.
 
 ## Prerequisites
@@ -79,3 +77,6 @@ python3 src/point_cloud.py
 | Right Camera RMS Error | $0.337\text{ px}$ |
 | Stereo Calibration RMS Error | $0.526\text{ px}$ |
 | Stereo Baseline ($\|T\|$) | $\approx 120.4\text{ mm}$ |
+
+
+(c)Codecyrax
