@@ -18,6 +18,13 @@ stereo-vision-3d-reconstruction/
    └── point_cloud.py               # Point cloud processing/visualization script
 
 ```
+> Run this script on your terminal to download the `CALIB` and `STEREO` dataset needed to run this.
+```bash
+#!/bin/bash
+curl -L -o ~/Downloads/stereo-vision-3d-reconstruction-dataset.zip\
+  https://www.kaggle.com/api/v1/datasets/download/codecyrax/stereo-vision-3d-reconstruction-dataset
+```
+
 > **Note on Generated Files:** Calibration matrices (`.yaml`), disparity maps (`.png`), and 3D point clouds (`.ply`) are not stored as static inputs—they are generated dynamically in the working directory as you run each step of the pipeline below.
 
 ## Prerequisites
