@@ -75,8 +75,7 @@ Reads both generated `.yaml` files, rectifies a target stereo image pair, comput
   Disparity-image
   
 <img width="958" height="672" alt="point_cloud" src="https://github.com/user-attachments/assets/ef2f7e87-a2f3-4f62-a525-bd71de8036d6" />
-Point-cloud[stereo_calibration_results.yaml](https://github.com/user-attachments/files/36689929/stereo_calibration_results.yaml)
-
+Point-cloud
 
 
 ### 4. Point Cloud Inspection
