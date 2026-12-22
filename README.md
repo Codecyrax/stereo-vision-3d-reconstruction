@@ -70,7 +70,14 @@ Reads both generated `.yaml` files, rectifies a target stereo image pair, comput
 ```bash
 ./stereo_matching
 ```
-* **Outputs:** `disparity_image.png`, `point_cloud.ply`
+* **Outputs:** `disparity_image.png`, `point_cloud.ply`, `rectified images `
+
+<img width="2208" height="1242" alt="rectified_left" src="https://github.com/user-attachments/assets/8b8b082e-71c0-45e2-8b02-a19ce54d26a8" />
+rectified_left
+
+<img width="2208" height="1242" alt="rectified_right" src="https://github.com/user-attachments/assets/21cf0f39-3fd2-4be5-832c-01acc82440a5" />
+rectified_right
+
   <img width="2208" height="1242" alt="disparity_image" src="https://github.com/user-attachments/assets/6ca74351-ad02-4020-b2e0-70d8cdd783a2" />
   Disparity-image
   
