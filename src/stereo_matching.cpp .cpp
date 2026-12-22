@@ -1,3 +1,7 @@
+/*
+ * Author: Zico (codecyrax)
+ * Created: 2024 @ TUGraz
+ */
 #include <iostream>
 #include <fstream>
 #include <opencv2/opencv.hpp>
