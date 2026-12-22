@@ -1,3 +1,9 @@
+"""
+
+Author: Zico (codecyrax)
+Created: 2023 dec 19 @TUGraz
+"""
+    
 #include <iostream>
 #include <opencv2/opencv.hpp>
 
