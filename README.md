@@ -36,7 +36,7 @@ curl -L -o ~/Downloads/stereo-vision-3d-reconstruction-dataset.zip\
 
 ## Build Instructions
 
-Compile the three C++ executables using `pkg-config`:
+Compile each one after the other since they are interdependable C++ executables using `pkg-config`:
 
 ```bash
 g++ -std=c++11 src/camera_calibration.cpp -o camera_calibration \$(pkg-config --cflags --libs opencv4)
