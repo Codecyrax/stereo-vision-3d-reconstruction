@@ -1,4 +1,4 @@
-run this script on your terminal to get the Point_cloud.ply. pushed it to kaggle since mr git does allow files more than 50mb.
+run this script on your terminal to download the Point_cloud.ply. pushed it to kaggle since mr git does allow files more than 50mb.
 
 ```bash
 #!/bin/bash
