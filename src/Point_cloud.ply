@@ -1,0 +1,7 @@
+run this script on your terminal to get the Point_cloud.ply. pushed it to kaggle since mr git does allow files more than 50mb.
+
+```bash
+#!/bin/bash
+curl -L -o ~/Downloads/point-cloud-ply.zip\
+  https://www.kaggle.com/api/v1/datasets/download/codecyrax/point-cloud-ply
+  ```
